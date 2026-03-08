@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora IRPF</title>
+    <meta name="description" content="Simulador simples de IRPF">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Simulador IRPF</h1>
+    </header>
+
+    <section class="card">
+        <form id="formulario">
+            <label for="salario">Salário (R$):</label><br>
+            <input type="text" id="salario" placeholder="R$ 0,00" inputmode="decimal" required>
+            <br>
+            <div class="botoes">
+                <button type="button" id="calcular">Calcular</button>
+                <button type="reset" id="limpar">Limpar</button>
+            </div>
+        </form>
+
+        <p>IRPF: <span id="ValorDoImposto">0</span></p>
+        <p>Alíquota efetiva: <span id="Aliquota">0%</span></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
